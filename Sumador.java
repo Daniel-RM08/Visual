@@ -7,7 +7,7 @@ class Sumador
 {
     public static void main(String[] args)
     {
-        System.out.println("la suma de 5 y 10 es: " + suma(5, 10));
+        System.out.println("la suma de 15 y 36 es: " + suma(15, 36));
     }
     /**
      * Suma dos números enteros.
